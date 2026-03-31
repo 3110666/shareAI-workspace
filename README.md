@@ -36,7 +36,7 @@ python skill/shared-task-workspace/scripts/install_task_workspace.py --target /p
 
 This copies the `task/` workspace into the target repository.
 
-## Relationship To LMOP
+## Project Scope
 
-This repository contains the reusable pattern only.
-LMOP can keep its own local implementation and custom role definitions while selectively syncing improvements from this standalone project.
+This repository contains only the reusable pattern.
+It is intended to be installed into other repositories as a lightweight shared workspace and skill package.
