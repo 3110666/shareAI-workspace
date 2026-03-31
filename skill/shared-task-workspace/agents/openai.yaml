@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shared Task Workspace"
+  short_description: "Lightweight file-based shared context for main agents and sub-agents"
+  default_prompt: "Set up a lightweight task workspace with current task, decisions, progress, role definitions, and sub-agent handoff templates. Keep it short and only document key transitions."
